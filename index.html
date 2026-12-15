@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoe Zhu · 朱钰 — Overseas KOL Marketing</title>
+<meta name="description" content="Zoe Zhu builds creator programs that convert. Three years of end-to-end overseas KOL marketing across TikTok, Instagram, YouTube and Facebook.">
+<link rel="canonical" href="https://portfolio.zoe-zhu.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portfolio.zoe-zhu.com/">
+<meta property="og:title" content="Zoe Zhu · 朱钰 — Overseas KOL Marketing">
+<meta property="og:description" content="Creator programs that convert: 10,000+ creators sourced (9,000+ in CRM pipeline), 106 completed collaborations, $100K+ GMV launched.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a5f'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23fdfdfb' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b1b1b; --muted:#6f6f6f; --faint:#a3a3a3;
+    --accent:#1e3a5f; --accent-soft:#e8edf4;
+    --paper:#fdfdfb; --band:#f5f1e8; --hairline:#e3ddd0;
+    --serif:"Fraunces","Noto Serif SC","Songti SC",Georgia,serif;
+    --sans:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);
+       font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--accent);color:#fff}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+
+  /* ---------- nav ---------- */
+  nav{position:sticky;top:0;z-index:50;background:rgba(253,253,251,.92);
+      backdrop-filter:blur(10px);border-bottom:1px solid var(--hairline)}
+  nav .wrap{display:flex;align-items:center;height:62px}
+  .brand{font-family:var(--serif);font-weight:900;font-size:19px;letter-spacing:.5px;text-decoration:none;color:var(--ink)}
+  .brand small{font-family:var(--sans);font-weight:500;font-size:12px;color:var(--muted);margin-left:8px;letter-spacing:1px}
+  .links{margin-left:auto;display:flex;gap:26px;align-items:center}
+  .links a.nl{font-size:13px;font-weight:500;letter-spacing:1.2px;color:var(--muted);text-decoration:none;text-transform:uppercase}
+  .links a.nl:hover{color:var(--accent)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+       font-size:13px;font-weight:600;letter-spacing:1px;padding:10px 22px;border-radius:999px}
+  .btn:hover{background:#152a46}
+  .btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+
+  /* ---------- hero ---------- */
+  header.hero{padding:96px 0 72px}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:5px;color:var(--accent);margin-bottom:22px}
+  h1{font-family:var(--serif);font-weight:900;line-height:1.12;letter-spacing:-.5px;
+     font-size:clamp(38px,6vw,68px);max-width:16ch}
+  h1 em{font-style:italic;color:var(--accent)}
+  .lede{margin-top:24px;max-width:62ch;font-size:17px;color:#3a3a3a}
+  .platforms{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+  .platforms span{font-size:11px;font-weight:700;letter-spacing:2.5px;color:var(--muted);
+                  border:1px solid var(--hairline);border-radius:999px;padding:7px 16px;background:#fff}
+  .cta-row{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+
+  /* ---------- numbers ---------- */
+  .band{background:var(--band);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+  .band .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:34px;padding-bottom:34px}
+  .stat{text-align:center;padding:0 12px}
+  .stat+.stat{border-left:1px solid var(--hairline)}
+  .stat .n{font-family:var(--serif);font-weight:900;font-size:clamp(30px,4vw,44px);color:var(--accent);line-height:1.1}
+  .stat .l{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.5}
+
+  /* ---------- sections ---------- */
+  section.block{padding:84px 0}
+  .sec-label{display:flex;align-items:baseline;margin-bottom:44px}
+  .sec-label .num{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--accent);margin-right:14px}
+  .sec-label h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,3.4vw,36px);letter-spacing:-.3px}
+  .sec-label .rule{flex:1;border-top:1px solid var(--hairline);margin-left:22px;transform:translateY(-6px)}
+
+  /* ---------- case studies ---------- */
+  .case{border:1px solid var(--hairline);border-radius:14px;background:#fff;
+        padding:40px 40px 36px;margin-bottom:30px}
+  .case .kicker{font-size:11px;font-weight:700;letter-spacing:3.5px;color:var(--accent);margin-bottom:12px}
+  .case h3{font-family:var(--serif);font-weight:700;font-size:clamp(22px,3vw,30px);line-height:1.25;max-width:24ch}
+  .meta{display:grid;grid-template-columns:repeat(4,auto);gap:8px 34px;justify-content:start;
+        margin:22px 0;padding:18px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+  .meta div .mk{font-size:10.5px;font-weight:700;letter-spacing:2px;color:var(--faint);text-transform:uppercase}
+  .meta div .mv{font-size:14px;font-weight:600;margin-top:3px}
+  .case h4{font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin:24px 0 10px}
+  .case p{font-size:15.5px;color:#333;max-width:72ch;margin-bottom:10px}
+  .result{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .result span{background:var(--accent-soft);color:var(--accent);font-size:13.5px;font-weight:600;
+               padding:9px 18px;border-radius:999px}
+  .result span b{font-weight:700}
+
+  /* ---------- method ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .step{border-top:2.5px solid var(--accent);padding-top:18px}
+  .step .sn{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--accent)}
+  .step h5{font-size:16px;font-weight:700;margin:8px 0}
+  .step p{font-size:14px;color:#444;line-height:1.65}
+  .why{margin-top:34px;background:var(--band);border:1px solid var(--hairline);border-radius:12px;padding:26px 30px}
+  .why p{font-size:15px;color:#333;max-width:78ch}
+  .why strong{color:var(--accent)}
+
+  /* ---------- systems ---------- */
+  .sys-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .sys{border:1px solid var(--hairline);border-radius:14px;padding:32px;background:#fff}
+  .sys .tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:2.5px;color:var(--accent);
+            border:1.5px solid var(--accent);border-radius:999px;padding:5px 14px;margin-bottom:16px;text-transform:uppercase}
+  .sys h3{font-family:var(--serif);font-size:22px;font-weight:700;margin-bottom:10px}
+  .sys p{font-size:14.5px;color:#444;margin-bottom:8px}
+  .sys .url{font-size:13px;color:var(--faint);margin-top:12px}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .about-col h4{font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .about-col ul{list-style:none}
+  .about-col li{font-size:14.5px;color:#333;padding:7px 0;border-bottom:1px dashed var(--hairline)}
+
+  /* ---------- contact ---------- */
+  section.contact{background:var(--ink);color:#f4f1ea;text-align:center}
+  section.contact .eyebrow{color:#8fb0d8}
+  section.contact h2{font-family:var(--serif);font-weight:900;font-size:clamp(30px,5vw,52px);
+                     line-height:1.15;max-width:20ch;margin:0 auto}
+  section.contact h2 em{font-style:italic;color:#8fb0d8}
+  .who{margin-top:22px;font-size:15px;color:#b9b9b9}
+  .who b{color:#f4f1ea}
+  .mail{display:inline-block;margin-top:30px;background:#f4f1ea;color:var(--ink);text-decoration:none;
+        font-size:16px;font-weight:700;letter-spacing:.5px;padding:16px 44px;border-radius:999px}
+  .mail:hover{background:#fff}
+  .note{margin-top:22px;font-size:13.5px;color:#8d8d8d}
+  footer{border-top:1px solid #333;margin-top:70px;padding:26px 0 8px;font-size:12.5px;color:#7a7a7a;
+         display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  footer .wrap{display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:760px){
+    .band .wrap{grid-template-columns:1fr 1fr;gap:26px 0}
+    .stat:nth-child(3){border-left:none}
+    .meta{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr}
+    .sys-grid{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+    .case{padding:28px 22px}
+    .links a.nl{display:none}
+    header.hero{padding:64px 0 52px}
+    section.block{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Zoe Zhu <small>朱钰</small></a>
+    <div class="links">
+      <a class="nl" href="#work">Work</a>
+      <a class="nl" href="#method">Method</a>
+      <a class="nl" href="#systems">Systems</a>
+      <a class="nl" href="#about">About</a>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">PORTFOLIO · KOL MARKETING</div>
+    <h1>Zoe Zhu builds <em>creator programs</em> that convert.</h1>
+    <p class="lede">Three years of end-to-end creator marketing across four platforms — sourcing, outreach, negotiation, content coordination, and revenue tracking. I build the systems that make scale possible, then run them.</p>
+    <div class="platforms">
+      <span>TIKTOK</span><span>INSTAGRAM</span><span>YOUTUBE</span><span>FACEBOOK</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="#work">View case studies ↓</a>
+      <a class="btn ghost" href="mailto:hello@zoe-zhu.com">hello@zoe-zhu.com</a>
+    </div>
+  </div>
+</header>
+
+<div class="band">
+  <div class="wrap">
+    <div class="stat"><div class="n">10,000+</div><div class="l">creators sourced &amp; vetted<br>9,000+ in my CRM pipeline</div></div>
+    <div class="stat"><div class="n">106</div><div class="l">collaborations completed<br>50–60 running monthly</div></div>
+    <div class="stat"><div class="n">$100K+</div><div class="l">GMV launched<br>(USD)</div></div>
+    <div class="stat"><div class="n">8</div><div class="l">campaigns run in parallel<br>solo</div></div>
+  </div>
+</div>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="sec-label"><span class="num">01</span><h2>Case studies</h2><span class="rule"></span></div>
+
+    <div class="case">
+      <div class="kicker">CASE 01 · CONVERSION</div>
+      <h3>Discount codes that turned creator content into trackable sales.</h3>
+      <div class="meta">
+        <div><div class="mk">Client</div><div class="mv">Eyewear brand (optical)</div></div>
+        <div><div class="mk">Role</div><div class="mv">Sole campaign owner, remote</div></div>
+        <div><div class="mk">Market</div><div class="mv">North America — Asian communities</div></div>
+        <div><div class="mk">Period</div><div class="mv">2025 – 2026</div></div>
+      </div>
+      <h4>The challenge</h4>
+      <p>Launching eyewear into North America with broad creator seeding meant paying for reach that never converts. The real opportunity was fit: frames designed for Asian face shapes, marketed to the audience that actually feels the difference.</p>
+      <h4>What I did</h4>
+      <p>Repositioned targeting around Chinese, Korean, and Japanese-American creator communities, vetting for genuine audience fit. Ran the full cycle solo — product selection, creator shortlisting, briefs, and tracking. Every creator received a unique discount code, making each conversion attributable to a specific person, and turning performance data into a shortlist of high-value creators for long-term partnerships.</p>
+      <div class="result">
+        <span><b>40+</b> creators activated</span>
+        <span>zero-cash seeding</span>
+        <span>every conversion code-attributed</span>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="kicker">CASE 02 · SYSTEMS</div>
+      <h3>Eight campaigns, four platforms, three markets — one person.</h3>
+      <div class="meta">
+        <div><div class="mk">Client</div><div class="mv">Australian brand group</div></div>
+        <div><div class="mk">Role</div><div class="mv">Sole KOL marketing owner</div></div>
+        <div><div class="mk">Markets</div><div class="mv">US · Australia · Germany</div></div>
+        <div><div class="mk">Period</div><div class="mv">2026 — present</div></div>
+      </div>
+      <h4>The challenge</h4>
+      <p>Eight concurrent product campaigns across TikTok, Instagram, YouTube, and Facebook, spanning the US, Australian, and German markets — with no team. Manual outreach and spreadsheet tracking capped throughput and buried follow-ups.</p>
+      <h4>What I built</h4>
+      <p>My own creator CRM: a structured database of 9,000+ vetted creators in active outreach — with a sourced reserve pool that takes the total past 10,000 — each with outreach status, templated sequences with a DE localization workflow, and follow-up automation that surfaces every pending reply and deadline. Sourcing, first contact, follow-up, and negotiation handoff became one pipeline instead of four scattered tasks. Built AI-first — LLM tools drafted the automation logic and the DE localization templates.</p>
+      <div class="result">
+        <span><b>8</b> campaigns in parallel</span>
+        <span><b>50–60</b> collaborations advanced monthly</span>
+        <span><b>1,171</b> creators replied — 13% of 8,677 contacted</span>
+        <span><b>106</b> collaborations completed</span>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="kicker">CASE 03 · CAMPAIGN LEADERSHIP</div>
+      <h3>Leading a gaming-hardware launch — strategy to budget.</h3>
+      <div class="meta">
+        <div><div class="mk">Client</div><div class="mv">BEITONG (game controllers)</div></div>
+        <div><div class="mk">Role</div><div class="mv">Campaign lead — strategy &amp; budget</div></div>
+        <div><div class="mk">Markets</div><div class="mv">North America &amp; Europe</div></div>
+        <div><div class="mk">Period</div><div class="mv">2023 – 2024</div></div>
+      </div>
+      <h4>The challenge</h4>
+      <p>Introducing a Chinese controller brand to North American and European gaming audiences — a market dominated by first-party controllers and entrenched challenger brands.</p>
+      <h4>What I did</h4>
+      <p>My first campaign planned independently, end-to-end: target creator profiling, budget allocation, and market strategy. Partnered with 10+ gaming creators — including a top-50 TikTok Shop seller (2023) — and, as a competitive gamer myself, briefed them in their own vocabulary.</p>
+      <div class="result">
+        <span><b>10+</b> gaming creators partnered, NA &amp; EU</span>
+        <span><b>Top 50</b> TikTok Shop seller (2023) secured</span>
+        <span><b>80+</b> paid partnerships closed (role total)</span>
+      </div>
+      <h4>Same period, multi-category</h4>
+      <p>Contributed across Pumiey (apparel), PatPat (kidswear), KUKA Home, Anker Eufy (3C), and MINISO US in-store activations — while building a 700+ creator database. $100K+ GMV launched during this role.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="block" id="method" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-label"><span class="num">02</span><h2>Method — one pipeline, four stages</h2><span class="rule"></span></div>
+    <div class="steps">
+      <div class="step">
+        <div class="sn">i.</div><h5>Source &amp; vet</h5>
+        <p>Platform-native discovery plus data tools (FastMoss, EchoTik) — audience fit, engagement quality, and brand-safety checks before any outreach.</p>
+      </div>
+      <div class="step">
+        <div class="sn">ii.</div><h5>Reach out, in their language</h5>
+        <p>English sequences written natively; German handled through a localization workflow I built — AI translation plus human-reviewed templates.</p>
+      </div>
+      <div class="step">
+        <div class="sn">iii.</div><h5>Negotiate &amp; brief</h5>
+        <p>Rates, usage rights, timelines — and a brief that protects the brand message while leaving creators room to sound like themselves.</p>
+      </div>
+      <div class="step">
+        <div class="sn">iv.</div><h5>Track to revenue</h5>
+        <p>Every collaboration tracked to attributable results — unique discount codes where possible — so the next shortlist is built on data, not guesswork.</p>
+      </div>
+    </div>
+    <div class="why">
+      <p><strong>Why the system matters.</strong> I designed and built this workflow myself, using AI tools as my engineering team — drafting automation logic, localizing outreach, and pressure-testing edge cases. It's the reason one specialist can run eight concurrent campaigns across four platforms and three markets.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="systems" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-label"><span class="num">03</span><h2>Systems I built</h2><span class="rule"></span></div>
+    <div class="sys-grid">
+      <div class="sys">
+        <div class="tag">Work system</div>
+        <h3>Outreach pipeline, end to end</h3>
+        <p>One pipeline for the whole function: sourcing and vetting fields, templated outreach sequences, a German localization workflow, and status tracking that surfaces every pending reply and deadline.</p>
+        <p>Currently carrying 8 parallel campaigns and 50–60 collaborations a month — maintained solo.</p>
+      </div>
+      <div class="sys">
+        <div class="tag">Personal project</div>
+        <h3>KOL CRM web app</h3>
+        <p>Independently designed and developed full-stack — React 19 + Next.js + Cloudflare D1. Creator profiles, campaigns, collaboration pipeline, and follow-up reminders in one place.</p>
+        <p>10,000+ creators sourced · 9,000+ in CRM · automated email outreach · Excel import/export. Three years of playbook, turned into software.</p>
+        <div class="url">Private system · walkthrough available on request</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-label"><span class="num">04</span><h2>About</h2><span class="rule"></span></div>
+    <div class="about-grid">
+      <div class="about-col">
+        <h4>What I do</h4>
+        <ul>
+          <li>Creator sourcing &amp; vetting</li>
+          <li>US / AU / DE market outreach</li>
+          <li>Negotiation &amp; briefing</li>
+          <li>Content &amp; GMV tracking</li>
+        </ul>
+      </div>
+      <div class="about-col">
+        <h4>How I work</h4>
+        <ul>
+          <li>Automation-first workflows</li>
+          <li>Sole owner of the function</li>
+          <li>Fully remote, cross-timezone</li>
+          <li>AI-augmented workflows</li>
+        </ul>
+      </div>
+      <div class="about-col">
+        <h4>Background</h4>
+        <ul>
+          <li>English major (BA)</li>
+          <li>Data tools: FastMoss, EchoTik</li>
+          <li>Frontend skills — deployed</li>
+          <li>8 colleagues trained on KOL workflow</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact block" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">NEXT STEP</div>
+    <h2>Let's talk about your <em>creator program.</em></h2>
+    <p class="who"><b>Zoe Zhu · 朱钰</b> — open to overseas KOL &amp; influencer marketing roles, remote, cross-timezone proven.</p>
+    <a class="mail" href="mailto:hello@zoe-zhu.com">hello@zoe-zhu.com</a>
+    <p class="note">Full résumé and campaign data available on request.</p>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Zoe Zhu · 朱钰</span>
+        <span>Overseas KOL Marketing — US / AU / DE</span>
+      </div>
+    </footer>
+  </div>
+</section>
+
+</body>
+</html>
